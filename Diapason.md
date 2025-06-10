@@ -25,6 +25,17 @@ Goes here
 | E2 | Huge | 2 |
 | F2 | Huge | 1 |
 | F#2 | Huge (Large) | 0 (12) |
-
+| G2 | Large | 11 |
+| G#2 | Large | 10 |
+| A2 | Large | 9 |
+| A#2 | Large | 8 |
+| B2 | Large | 7 |
+| C3 | Large | 6 |
+| C#3 | Large | 5 |
+| D3 | Large | 4 | 
+| D#3 | Large | 3 |
+| E3 | Large | 2 | 
+| F3 | Large | 1 |
+| F#3 | Large (Medium) | 0 (12) |
 ***
 [Back to Pipes](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipes)
