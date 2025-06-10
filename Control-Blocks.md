@@ -1,6 +1,6 @@
-<h3>The Current Controll Blocks</h3>
+<h3>The Current Control Blocks</h3>
 <br>
-[Windchest]()<br>
-[Windchest Controller]()<br>
-[Keyboard Relay]()<br>
-[Stop Master]()<br>
+[Windchest]() <br>
+[Windchest Controller]() <br>
+[Keyboard Relay]() <br>
+[Stop Master]() <br>
