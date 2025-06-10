@@ -1,13 +1,12 @@
 # Welcome to the Sound of Steam wiki!
 **Create: Sound of Steam** is a **Create 6.0** addon for Forge 1.20.1 and Neoforge 1.21.1. It adds more pipe organ-type blocks to go with the [Steam Whistle](https://create.fandom.com/wiki/Steam_Whistle).
 
-To get started, check out the installation guide. (<- link here)
+To get started, check out the [[installation guide|Installation Guide]]. (<- link here)
 
 ## Content
-- Pipes (<- link here)
-- Control Blocks (<- link here)
-- MIDI Compatibility (<- link here)
-
+- [[Pipes|Pipes]]
+- [[Control Blocks|Control Blocks]]
+- [[MIDI Compatibility|MIDI Compatibility]]
 ## Links
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-sound-of-steam)
 - [Modrinth](https://modrinth.com/mod/create-sound-of-steam)
