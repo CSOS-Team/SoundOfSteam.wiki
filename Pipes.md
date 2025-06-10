@@ -11,7 +11,7 @@
 
 ## Crafting Components
 - [Pipe Base]()
-- [Brass Boot]()
+- [Brass Boot](https://github.com/CSOS-Team/SoundOfSteam/wiki/Brass-Boot)
 - [Copper Boot]()
 - [Dark Oak Boot](https://github.com/CSOS-Team/SoundOfSteam/wiki/Dark-Oak-Boot)
 
