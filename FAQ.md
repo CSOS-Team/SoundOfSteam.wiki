@@ -12,3 +12,6 @@ A: At the moment, I'm only developing the mod for 1.20.1 and 1.21.1. However, af
 
 Q: "Will this be on Fabric?"
 A: The mod is currently being developed for Forge only, but a few people have offered to help me port it to a multiloader template, so that may change very soon!
+
+***
+[[Home|]]
