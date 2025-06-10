@@ -1,1 +1,3 @@
-[[Live MIDI|Live MIDI]]
+## Types of MIDI
+- [[Live MIDI|Live MIDI]]
+- [[MIDI Playback|MIDI PLayback]]
