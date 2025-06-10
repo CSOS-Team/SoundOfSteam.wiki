@@ -6,6 +6,10 @@ The Diapason is a pipe that plays at an 8’ pitch. It’s the main voice of an 
 
 Goes here
 
+## Sound Samples
+
+Putsomethingherelater.mp3
+
 ## Range
 
 (Items in brackets indicate a pipe of a different size that plays the same pitch)
