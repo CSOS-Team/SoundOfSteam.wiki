@@ -10,7 +10,7 @@
 - [Posaune](https://github.com/CSOS-Team/SoundOfSteam/wiki/Posaune)
 
 ## Crafting Components
-- [Pipe Base]()
+- [Pipe Base](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipe-Base)
 - [Brass Boot](https://github.com/CSOS-Team/SoundOfSteam/wiki/Brass-Boot)
 - [Copper Boot]()
 - [Dark Oak Boot](https://github.com/CSOS-Team/SoundOfSteam/wiki/Dark-Oak-Boot)
