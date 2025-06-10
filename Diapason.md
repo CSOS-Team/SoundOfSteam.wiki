@@ -22,7 +22,7 @@ Goes here
 | D#2 | Huge | 4 |
 | E2 | Huge | 3 |
 | F2 | Huge | 2 |
-| F#2 | Huge | 1 |
+| F#2 | Huge (Large) | 1 (13) |
 
 ***
 [Back to Pipes](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipes)
