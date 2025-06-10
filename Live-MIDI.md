@@ -8,4 +8,4 @@ Here's a chart that shows you what item to put in the second slot of the Redston
 
 
 ***
-[[Types of MIDI|MIDI COMPATABILITY]]
+[[Back to MIDI-Compatibility|MIDI-Compatibility]]
