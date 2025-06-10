@@ -5,6 +5,6 @@
 [Piccolo](https://github.com/CSOS-Team/SoundOfSteam/wiki/Piccolo)<br>
 [Nasard](https://github.com/CSOS-Team/SoundOfSteam/wiki/Nasard)<br>
 [Trompette](https://github.com/CSOS-Team/SoundOfSteam/wiki/Trompette)<br>
-[Vox Humana]()<br>
+[Vox Humana](https://github.com/CSOS-Team/SoundOfSteam/wiki/Vox-Humana)<br>
 [Subbass]()<br>
 [Posaune]()<br>
