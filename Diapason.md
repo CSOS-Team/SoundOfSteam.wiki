@@ -8,6 +8,8 @@ Goes here
 
 ## Range
 
+(Items in brackets indicate a pipe of a different size that plays the same pitch)
+
 | Note     | Size | Length | 
 | -------- | -----| ------ |
 | F#1 | Huge | 13 |
