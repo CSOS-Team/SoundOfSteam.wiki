@@ -4,7 +4,7 @@
 [Gamba](https://github.com/CSOS-Team/SoundOfSteam/wiki/Gamba)<br>
 [Piccolo](https://github.com/CSOS-Team/SoundOfSteam/wiki/Piccolo)<br>
 [Nasard](https://github.com/CSOS-Team/SoundOfSteam/wiki/Nasard)<br>
-[Trompette]()<br>
+[Trompette](https://github.com/CSOS-Team/SoundOfSteam/wiki/Trompette)<br>
 [Vox Humana]()<br>
 [Subbass]()<br>
 [Posaune]()<br>
