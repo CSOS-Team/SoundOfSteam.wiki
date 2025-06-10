@@ -12,6 +12,17 @@ Goes here
 | -------- | -----| ------ |
 | F#1 | Huge | 13 |
 | G1 | Huge | 12 |
+| G#1 | Huge | 11 | 
+| A1 | Huge | 10 |
+| A#1 | Huge | 9 |
+| B1 | Huge | 8 |
+| C2 | Huge | 7 |
+| C#2 | Huge | 6 |
+| D2 | Huge | 5 |
+| D#2 | Huge | 4 |
+| E2 | Huge | 3 |
+| F2 | Huge | 2 |
+| F#2 | Huge | 1 |
 
 ***
 [Back to Pipes](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipes)
