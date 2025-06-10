@@ -9,7 +9,7 @@
 </tr>
 </table>
 
-## How to use the WindChest Controller
+## How to use the WindChest
 
 ![windchest_tutorial](https://github.com/user-attachments/assets/e25b23e6-47c2-4b69-ac3e-aaf8c515fcfa)
 
