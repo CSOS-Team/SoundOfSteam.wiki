@@ -1,7 +1,7 @@
 <table>
 <tr>
 <th>Windchest</th>
-<th>Powered Winchest</th>
+<th>Powered Windchest</th>
 </tr>
 <tr>
 <td><img src="https://github.com/user-attachments/assets/de50a6c5-816d-4f1a-818b-51c789e43e25" width="200" height="auto"></td>
@@ -9,7 +9,7 @@
 </tr>
 </table>
 
-## How to use the WindChest
+## How to use the Windchest
 
 ![windchest_tutorial](https://github.com/user-attachments/assets/e25b23e6-47c2-4b69-ac3e-aaf8c515fcfa)
 
