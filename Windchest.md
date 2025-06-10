@@ -9,4 +9,9 @@
 </tr>
 </table>
 
+## How to use the WindChest Controller
+
+![windchest_tutorial](https://github.com/user-attachments/assets/e25b23e6-47c2-4b69-ac3e-aaf8c515fcfa)
+
+***
 [Back to Control Blocks](https://github.com/CSOS-Team/SoundOfSteam/wiki/Control-Blocks)
