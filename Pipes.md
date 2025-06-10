@@ -6,5 +6,5 @@
 [Nasard](https://github.com/CSOS-Team/SoundOfSteam/wiki/Nasard)<br>
 [Trompette](https://github.com/CSOS-Team/SoundOfSteam/wiki/Trompette)<br>
 [Vox Humana](https://github.com/CSOS-Team/SoundOfSteam/wiki/Vox-Humana)<br>
-[Subbass]()<br>
+[Subbass](https://github.com/CSOS-Team/SoundOfSteam/wiki/Subbass)<br>
 [Posaune]()<br>
