@@ -2,7 +2,7 @@
 [Diapason](https://github.com/CSOS-Team/SoundOfSteam/wiki/Diapason)<br>
 [Gedeckt](https://github.com/CSOS-Team/SoundOfSteam/wiki/Gedeckt)<br>
 [Gamba](https://github.com/CSOS-Team/SoundOfSteam/wiki/Gamba)<br>
-[Piccolo]()<br>
+[Piccolo](https://github.com/CSOS-Team/SoundOfSteam/wiki/Piccolo)<br>
 [Nasard]()<br>
 [Trompette]()<br>
 [Vox Humana]()<br>
