@@ -13,7 +13,7 @@
 - [Pipe Base]()
 - [Brass Boot]()
 - [Copper Boot]()
-- [Dark Oak Boot]()
+- [Dark Oak Boot](https://github.com/CSOS-Team/SoundOfSteam/wiki/Dark-Oak-Boot)
 
 ***
 [Home](https://github.com/CSOS-Team/SoundOfSteam/wiki)
