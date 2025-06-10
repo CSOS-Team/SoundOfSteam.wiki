@@ -8,5 +8,12 @@
 - [Vox Humana](https://github.com/CSOS-Team/SoundOfSteam/wiki/Vox-Humana)
 - [Subbass](https://github.com/CSOS-Team/SoundOfSteam/wiki/Subbass)
 - [Posaune](https://github.com/CSOS-Team/SoundOfSteam/wiki/Posaune)
+
+## Crafting Components
+- [Pipe Base]()
+- [Brass Boot]()
+- [Copper Boot]()
+- [Dark Oak Boot]()
+
 ***
 [Home](https://github.com/CSOS-Team/SoundOfSteam/wiki)
