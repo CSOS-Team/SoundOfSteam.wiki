@@ -41,5 +41,43 @@ Putsomethingherelater.mp3
 | E3 | Large | 2 | 
 | F3 | Large | 1 |
 | F#3 | Large (Medium) | 0 (12) |
+| G3 | Medium | 11 |
+| G#3 | Medium | 10 |
+| A3 | Medium | 9 |
+| A#3 | Medium | 8 |
+| B3 | Medium | 7 |
+| C4 | Medium | 6 |
+| C#4 | Medium | 5 |
+| D4 | Medium | 4 |
+| D#4 | Medium | 3 |
+| E4 | Medium | 2 |
+| F4 | Medium | 1 |
+| F#4 | Medium (Small) | 0 (12) |
+| G4 | Small | 11 |
+| G#4 | Small | 10 |
+| A4 | Small | 9 |
+| A#4 | Small | 8 |
+| B4 | Small | 7 |
+| C5 | Small | 6 |
+| C#5 | Small | 5 |
+| D5 | Small | 4 |
+| D#5 | Small | 3 |
+| E5 | Small | 2 |
+| F5 | Small | 1 |
+| F#5 | Small (Tiny) | 0 (12) |
+| G5 | Tiny | 11 |
+| G#5 | Tiny | 10 |
+| A5 | Tiny | 9 |
+| A#5 | Tiny | 8 |
+| B5 | Tiny | 7 |
+| C6 | Tiny | 6 |
+| C#6 | Tiny | 5 |
+| D6 | Tiny | 4 |
+| D#6 | Tiny | 3 |
+| E6 | Tiny | 2 |
+| F6 | Tiny | 1 |
+| F#6 | Tiny | 0 |
+
+
 ***
 [Back to Pipes](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipes)
