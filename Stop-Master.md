@@ -8,5 +8,10 @@ Takes an input from the [[Keyboard Relay]] and transmits it to Redstone Links
 
 ## History
 
+| Version    | Change |
+| -------- | ------- |
+| 0.7  | Stop master added    |
+| 0.71 | Added Stop Master to creative Inventory     |
+
 [Back to Control Blocks](https://github.com/CSOS-Team/SoundOfSteam/wiki/Control-Blocks)
 
