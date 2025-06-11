@@ -20,7 +20,7 @@ https://github.com/user-attachments/assets/19982c2e-3fe0-46e8-b5fd-5ac69165f928
 
 https://github.com/user-attachments/assets/f6f12d42-ddd9-4d86-9ea1-6524a31fbe9a
 
-## Range
+## Range: F#1-F#6
 
 (Items in brackets indicate a pipe of a different size that plays the same pitch)
 
