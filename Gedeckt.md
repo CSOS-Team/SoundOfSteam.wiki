@@ -1,5 +1,7 @@
 <img src="https://github.com/user-attachments/assets/5685ebd0-086b-4db6-acc5-28b35a1c9d4f" width="200" height="auto">
 
+The Gedeckt is a pipe that plays at an 8’ pitch. It has a smooth and round tone. It’s name means "stopped" or covered" and it's probably one of the most common flute stops in an organ.
+
 ## Crafting
 | Ingredients | Recipe |
 | ----------- | ------ |
