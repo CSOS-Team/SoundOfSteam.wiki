@@ -1,5 +1,7 @@
 <img src="https://github.com/user-attachments/assets/e9623736-3d3d-406f-a346-7d5c26bd5f51" width="200" height="auto">
 
+The Vox Humana is an 8’ stop commonly found on French Romatic and Theatre/Cinema organs.
+
 ## Range
 
 (Items in brackets indicate a pipe of a different size that plays the same pitch)
