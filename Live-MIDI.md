@@ -13,6 +13,10 @@ Here's a chart that shows you what item to put in the second slot of the Redston
 
 ![tuning_chart](https://github.com/user-attachments/assets/69095a2e-e83f-46db-89c0-8af15cd78b9f)
 
+## YouTube Walkthrough
+
+[Stop Master and Keyboard Relay Tutorial](https://youtu.be/cCEC5PZsBVs?si=1N-mg2hsZz-zqR56)
+
 
 
 ***
