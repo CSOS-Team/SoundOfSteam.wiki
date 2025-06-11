@@ -1,6 +1,6 @@
 <img src="https://github.com/user-attachments/assets/e9623736-3d3d-406f-a346-7d5c26bd5f51" width="200" height="auto">
 
-The Vox Humana is an 8’ stop commonly found on French Romatic and Theatre/Cinema organs.
+The Vox Humana is an 8’ stop commonly found on French Romantic and Theatre/Cinema organs. It’s designed to replicate the human voice.
 
 ## Range
 
@@ -69,6 +69,7 @@ The Vox Humana is an 8’ stop commonly found on French Romatic and Theatre/Cine
 | E6 | Tiny | 2 |
 | F6 | Tiny | 1 |
 | F#6 | Tiny | 0 |
+
 
 
 ***
