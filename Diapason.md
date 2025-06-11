@@ -10,7 +10,15 @@ The Diapason is a pipe that plays at an 8’ pitch. It’s the main voice of an 
 
 ## Sound Samples
 
-Putsomethingherelater.mp3
+https://github.com/user-attachments/assets/cadae8db-7d63-411b-ac5e-2807d32b369f
+
+https://github.com/user-attachments/assets/5618b96e-6cb7-47f4-87f3-0fe1b8aef37d
+
+https://github.com/user-attachments/assets/e66483bd-19fd-41c7-9356-a23c458bf62a
+
+https://github.com/user-attachments/assets/19982c2e-3fe0-46e8-b5fd-5ac69165f928
+
+https://github.com/user-attachments/assets/f6f12d42-ddd9-4d86-9ea1-6524a31fbe9a
 
 ## Range
 
