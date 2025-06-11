@@ -4,6 +4,8 @@ Takes an input from the [[Keyboard Relay]] and transmits it to Redstone Links
 
 ## Usage
 
+See tutorial at [[Live Midi]]
+
 ## Crafting
 
 ## History
