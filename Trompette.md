@@ -1,4 +1,5 @@
 <img src="https://github.com/user-attachments/assets/a136dc5e-7739-45e1-b2c2-ea423ab8dbf0" width="200" height="auto">
+The Trompette is a pipe that plays at an 8’ pitch. It has a loud, buzzy and demanding tone. It’s a reed pipe that is commonly used as both a solo stop and to add extra strength to the chorus.
 
 ## Range
 
