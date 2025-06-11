@@ -1,5 +1,10 @@
 <img src="https://github.com/user-attachments/assets/5685ebd0-086b-4db6-acc5-28b35a1c9d4f" width="200" height="auto">
 
+## Crafting
+| Ingredients | Recipe |
+| ----------- | ------ |
+| 1 Spruce Plank, 1 Spruce Slab, 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/35fa21d0-a923-42de-901c-76a1ecdfc5bb" width="auto" height="196"> |
+
 ## Range
 
 (Items in brackets indicate a pipe of a different size that plays the same pitch)
