@@ -3,7 +3,8 @@
 ## Crafting
 | Ingredients | Recipe |
 | ----------- | ------ |
-| 1 Spruce Plank, 1 Spruce Slab, 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/35fa21d0-a923-42de-901c-76a1ecdfc5bb" width="auto" height="196"> |
+| 1 Spruce Plank, 1 Spruce Slab, 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/5521da25-9668-4307-8912-073c3081ef33" width="auto" height="196"> |
+
 
 ## Range
 
