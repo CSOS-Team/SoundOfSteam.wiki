@@ -2,6 +2,11 @@
 
 The Trompette is a pipe that plays at an 8’ pitch. It has a loud, buzzy and demanding tone. It’s a reed pipe that is commonly used as both a solo stop and to add extra strength to the chorus.
 
+## Crafting
+| Ingredients | Recipe |
+| ----------- | ------ |
+| 1 Braas Sheet, 1 ______, 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/1541ded1-0578-4229-930c-1dc58ff694af" width="auto" height="196"> |
+
 ## Range
 
 (Items in brackets indicate a pipe of a different size that plays the same pitch)
