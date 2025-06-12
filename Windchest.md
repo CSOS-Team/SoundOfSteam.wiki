@@ -13,5 +13,10 @@
 
 ![windchest_tutorial](https://github.com/user-attachments/assets/e25b23e6-47c2-4b69-ac3e-aaf8c515fcfa)
 
+## Crafting
+| Ingredients | Recipe |
+| ----------- | ------ |
+| 1 Fluid Pipe, 1 Spruce Slab, 1 Redstone Dust, 1 Oak Plank | <img src="https://github.com/user-attachments/assets/a258767b-77db-4267-8a71-a91a4e25bf93" width="auto" height="196"> |
+
 ***
 [Back to Control Blocks](https://github.com/CSOS-Team/SoundOfSteam/wiki/Control-Blocks)
