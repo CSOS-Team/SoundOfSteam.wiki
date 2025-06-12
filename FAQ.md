@@ -1,7 +1,6 @@
 # Frequently Asked Questions
 
 Q: Where can I download the mod?
-
 A: [Curseforge](https://www.curseforge.com/minecraft/mc-mods/create-sound-of-steam) and [Modrinth](https://modrinth.com/mod/create-sound-of-steam)
 
 Q: "Can you add X pipe?"
