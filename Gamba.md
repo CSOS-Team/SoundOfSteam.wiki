@@ -9,7 +9,10 @@ As a 4' stop, the Gamba is designed to play octaves (perfect 8th) with other 8' 
 It is the first thing you'll add to start building a chorus.
 
 ## Crafting
-(details coming soon)
+| Ingredients | Recipe |
+| ----------- | ------ |
+| 1 Iron Ingot, 1 Iron Sheet, 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/229b7570-8b25-4882-ba51-21c780339441" width="auto" height="196"> |
+
 ## Range: F#2-F#7
 
 (Items in brackets indicate a pipe of a different size that plays the same pitch)
