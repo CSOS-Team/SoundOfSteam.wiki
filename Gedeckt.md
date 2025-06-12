@@ -8,7 +8,7 @@ The Gedeckt is a pipe that plays at an 8’ pitch. It has a smooth and round ton
 | 1 Spruce Plank, 1 Spruce Slab, 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/5521da25-9668-4307-8912-073c3081ef33" width="auto" height="196"> |
 
 
-## Range
+## Range (F#1-F#6)
 
 (Items in brackets indicate a pipe of a different size that plays the same pitch)
 
