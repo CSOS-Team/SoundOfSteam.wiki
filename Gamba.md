@@ -32,7 +32,7 @@ It is the first thing you'll add to start building a chorus.
 | E3| Huge | 2 |
 | F3 | Huge | 1 |
 | F#3 | Huge (Large) | 0 (12) |
-| G3c| Large | 11 |
+| G3| Large | 11 |
 | G#3 | Large | 10 |
 | A3 | Large | 9 |
 | A#3 | Large | 8 |
