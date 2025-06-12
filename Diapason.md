@@ -1,6 +1,6 @@
 <img src="https://github.com/user-attachments/assets/7071cdc9-f0b3-4e4e-a1fb-57bd86ca9723" width="200" height="auto">
 
-The Diapason is a pipe that plays at an 8’ pitch. It’s the main voice of an organ and is the only stop that isn’t trying to imitate a real instrument.
+The Diapason is a pipe that plays at an 8’ pitch. It’s the main voice of an organ and is the only stop that doesn't imitate a real instrument.
 
 ## Crafting
 | Ingredients | Recipe |
