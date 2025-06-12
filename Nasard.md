@@ -11,6 +11,10 @@ For example, if the 8’ pipe is playing a C4, the Nasard should be playing a G5
 You can also use it to enrich the sound of a chorus by combining an 8’, 4’, 2’, and the 2 2/3 to make it even brighter!
 
 ## Crafting
+| Ingredients | Recipe |
+| ----------- | ------ |
+| 2 Copper Ingot, 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/da59e19e-63a1-4e73-ad39-8c123d8d6958" width="auto" height="196"> |
+
 
 
 ***
