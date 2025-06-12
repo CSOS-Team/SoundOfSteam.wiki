@@ -81,5 +81,12 @@ It is the first thing you'll add to start building a chorus.
 | F7 | Tiny | 1 |
 | F#7 | Tiny | 0 |
 
+## History
+
+| Version | Change |
+|-|-|
+| Beta 0.0.2 | Added Gamba |
+
+
 ***
 [Back to Pipes](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipes)
