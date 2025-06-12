@@ -75,6 +75,11 @@ The Trompette is a pipe that plays at an 8’ pitch. It has a loud, buzzy and de
 | F6 | Tiny | 1 |
 | F#6 | Tiny | 0 |
 
+## History
+
+| Version | Change |
+|-|-|
+| Beta 0.0.2 | Added Trompette |
 
 ***
 [Back to Pipes](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipes)
