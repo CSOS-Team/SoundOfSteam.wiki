@@ -2,6 +2,11 @@
 
 The Vox Humana is an 8’ stop commonly found on French Romantic and Theatre/Cinema organs. It’s designed to replicate the human voice.
 
+## Crafting
+| Ingredients | Recipe |
+| ----------- | ------ |
+| 1 Brass Sheet, 1 [[Copper Boot]], 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/591c2bc2-60de-4e23-b7f5-bb8c3a9922ef" width="auto" height="196"> |
+
 ## Range
 
 (Items in brackets indicate a pipe of a different size that plays the same pitch)
