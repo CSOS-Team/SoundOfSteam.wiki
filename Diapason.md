@@ -88,6 +88,12 @@ https://github.com/user-attachments/assets/f6f12d42-ddd9-4d86-9ea1-6524a31fbe9a
 | F6 | Tiny | 1 |
 | F#6 | Tiny | 0 |
 
+## History
+
+| Version | Change |
+|-|-|
+| Beta 0.0.2 | Added Diapason |
+
 
 ***
 [Back to Pipes](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipes)
