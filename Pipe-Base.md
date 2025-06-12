@@ -1,6 +1,6 @@
 <img src="https://github.com/user-attachments/assets/d80f16f9-3668-4919-bc26-f1abad660237" width="200" height="auto">
 
-The pipe base is mostly used in crafting recipes, although it works like a normal pipe (without any sound).
+The pipe base is mostly used in crafting recipes. It can also be placed and used as a decorative steam emitter.
 
 ## Crafting
 | Ingredients | Recipe |
