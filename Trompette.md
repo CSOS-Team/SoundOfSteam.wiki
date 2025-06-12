@@ -5,7 +5,7 @@ The Trompette is a pipe that plays at an 8’ pitch. It has a loud, buzzy and de
 ## Crafting
 | Ingredients | Recipe |
 | ----------- | ------ |
-| 1 Braas Sheet, 1 ______, 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/1541ded1-0578-4229-930c-1dc58ff694af" width="auto" height="196"> |
+| 1 Braas Sheet, 1 [[Brass Boot]], 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/1541ded1-0578-4229-930c-1dc58ff694af" width="auto" height="196"> |
 
 ## Range
 
