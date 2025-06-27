@@ -1,4 +1,11 @@
-##  All the Current Pipes in Create: Sound of Steam
+## Pitches
+Each pipe creates a specific pitch, which is determined by its length and octave (thickness). You can increase the length of a pipe by right-clicking it with more of the same pipe, and cycle through octaves with a wrench.
+<br>
+A complete table of the pitches each pipe can produce is seen below. (Credit to lindler on Discord)
+![image](https://github.com/user-attachments/assets/d9539ebd-83e8-45c0-a28b-1225e3bc2892)
+
+
+## List of Pipes
 - [Diapason](https://github.com/CSOS-Team/SoundOfSteam/wiki/Diapason)
 - [Gedeckt](https://github.com/CSOS-Team/SoundOfSteam/wiki/Gedeckt)
 - [Gamba](https://github.com/CSOS-Team/SoundOfSteam/wiki/Gamba)
