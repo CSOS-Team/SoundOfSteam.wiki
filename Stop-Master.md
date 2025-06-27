@@ -2,6 +2,8 @@
 
 Takes an input from the [[Keyboard Relay]] and transmits it to Redstone Links
 
+### Currently Only Available in 1.20.1
+
 ## Usage
 
 See tutorial at [[Live Midi]]
