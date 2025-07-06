@@ -9,8 +9,12 @@
 </tr>
 </table>
 
+Controls whether the row of connected [[Windchest]] are activated. 
+
 ## How to use the Windchest Controller
 To be used with the [[Windchest]]
+
+Place down the [[Windchest]] (maximum of 13 in a row) with the arrows pointing towards the Windchest Controller. You can place pipes on the top and sides of the block. Place an encased fan facing into any side of the Windchest controller and give it rotation.You can apply redstone power to the Windchest Controller to active all the connected Windchest. Pipes will only make sound when the Windchest is in the powered state.
 
 ![windchest_tutorial](https://github.com/user-attachments/assets/e25b23e6-47c2-4b69-ac3e-aaf8c515fcfa)
 
