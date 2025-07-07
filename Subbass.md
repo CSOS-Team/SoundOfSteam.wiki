@@ -65,5 +65,12 @@ The Subbass is a 16' pipe. It is essentially a Bass variation of the [[Gedeckt]]
 | F4 | Small | 1 |
 | F#4 | Small | 0 |
 
+## History
+
+| Version | Change |
+|-|-|
+| Beta 0.0.2 | Added Subbass |
+
+
 ***
 [Back to Pipes](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipes)
