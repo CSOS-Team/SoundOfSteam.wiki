@@ -78,6 +78,13 @@ The Vox Humana is an 8’ stop commonly found on French Romantic and Theatre/Cin
 
 ***
 
+## History
+
+| Version | Change |
+|-|-|
+| Beta 0.6 | Added Vox Humana |
+
+
 <a name="footnote-1"><sup>1</sup>Editors note: Although, I think it sounds more like a choir of goats. </a>
 
 
