@@ -15,7 +15,11 @@ You can also use it to enrich the sound of a chorus by combining an 8’, 4’, 
 | ----------- | ------ |
 | 2 Copper Ingot, 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/da59e19e-63a1-4e73-ad39-8c123d8d6958" width="auto" height="196"> |
 
+## History
 
+| Version | Change |
+|-|-|
+| Beta 0.0.2 | Added Nasard |
 
 ***
 [Back to Pipes](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipes)
