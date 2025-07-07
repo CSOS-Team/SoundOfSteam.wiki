@@ -4,9 +4,10 @@
 To get started, check out the [[installation guide|Installation Guide]].
 
 ## Content
-- [[Pipes|Pipes]]
-- [[Control Blocks|Control Blocks]]
-- [[MIDI Compatibility|MIDI Compatibility]]
+- [[Pipes]]
+- [[Control Blocks]]
+- [[MIDI Compatibility]]
+- [[Advancements]]
 - [[FAQ|FAQ]]
 ## Links
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-sound-of-steam)
