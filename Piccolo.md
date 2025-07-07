@@ -81,4 +81,11 @@ The Piccolo is a 2' stop, so it play 2 octaves above the 8' stops. Likely, you c
 
 ***
 
+## History
+
+| Version | Change |
+|-|-|
+| Beta 0.0.2 | Added Piccolo |
+
+
 [Back to Pipes](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipes)
