@@ -20,5 +20,6 @@ To get started, check out the [[installation guide|Installation Guide]].
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-sound-of-steam)
 - [Modrinth](https://modrinth.com/mod/create-sound-of-steam)
 - [Official Discord](https://discord.com/invite/bhxgTnZfa7)
-- [Developer's Youtube](https://youtube.com/@finchymcfinch)
+- [Finchy's Youtube](https://youtube.com/@finchymcfinch)
+- [Deanos Youtube](https://youtube.com/@deanosaur75)
 - [Github](https://github.com/FinchyMcFinch/PipeOrgans)
