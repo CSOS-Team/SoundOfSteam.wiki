@@ -15,12 +15,22 @@ A complete table of the pitches each pipe can produce is seen below. (Credit to 
 - [Vox Humana](https://github.com/CSOS-Team/SoundOfSteam/wiki/Vox-Humana)
 - [Subbass](https://github.com/CSOS-Team/SoundOfSteam/wiki/Subbass)
 - [Posaune](https://github.com/CSOS-Team/SoundOfSteam/wiki/Posaune)
+- Voix Celeste
+- Viola
+- English Horn
+- Hohlflute
+- Rohrflute
+- Haunted Whistle
+- Prestant
 
 ## Crafting Components
 - [Pipe Base](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipe-Base)
 - [Brass Boot](https://github.com/CSOS-Team/SoundOfSteam/wiki/Brass-Boot)
 - [Copper Boot](https://github.com/CSOS-Team/SoundOfSteam/wiki/Copper-Boot)
 - [Dark Oak Boot](https://github.com/CSOS-Team/SoundOfSteam/wiki/Dark-Oak-Boot)
+- Iron Boot
+- Brass Reed
+- Tuning Wire
 
 ***
 [Home](https://github.com/CSOS-Team/SoundOfSteam/wiki)
