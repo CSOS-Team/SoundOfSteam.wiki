@@ -11,11 +11,16 @@ To Play your Organ in Real Time, you'll need the [[Stop Master|Stop Master]] and
 ## Frequency Chart
 Here's a chart that shows you what item to put in the second slot of the Redstone Links to determine what MIDI note activates the signal.
 
-![tuning_chart](https://github.com/user-attachments/assets/69095a2e-e83f-46db-89c0-8af15cd78b9f)
+<img width="500" height="auto" alt="Tuning Chart" src="https://github.com/user-attachments/assets/7d98613c-a7e8-48e1-8dfc-ac5ce9016eb3" />
+<p>
+<a href="URL_TO_IMAGE" download="https://github.com/user-attachments/assets/7d98613c-a7e8-48e1-8dfc-ac5ce9016eb3">Download Image</a>
+</p>
+
 
 ## YouTube Walkthrough
 
 [Stop Master and Keyboard Relay Tutorial](https://youtu.be/cCEC5PZsBVs?si=1N-mg2hsZz-zqR56)
+
 
 
 
