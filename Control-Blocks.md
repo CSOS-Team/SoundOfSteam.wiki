@@ -2,6 +2,8 @@
 
 - [[Windchest and Windchest Controller]]
 - [Keyboard Relay](https://github.com/CSOS-Team/SoundOfSteam/wiki/Keyboard-Relay)
+- [Tracker Bar] (https://github.com/CSOS-Team/SoundOfSteam/wiki/Tracker-Bar)
+- [Roll Authoring Table] (https://github.com/CSOS-Team/SoundOfSteam/wiki/Roll-Authoring-Table)
 
 <h3>Legacy Control Blocks (removed) </h3>
 
