@@ -5,7 +5,10 @@ To get started, check out the [[installation guide|Installation Guide]].
 
 ### Recent Updates
 
-[What's new in CSOS Beta 0.8.0](https://www.youtube.com/watch?v=tTAwHYY_cG8)
+<b>What's new in CSOS Beta 0.8.0?</b>
+
+  [![What's new in CSOS Beta 0.8.0](https://github.com/user-attachments/assets/887cff21-5358-4210-98ec-b5e62c84c230)](https://www.youtube.com/watch?v=tTAwHYY_cG8)
+
 
 ## Content
 - [[Pipes]]
