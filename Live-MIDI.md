@@ -13,7 +13,9 @@ Here's a chart that shows you what item to put in the second slot of the Redston
 
 <img width="500" height="auto" alt="Tuning Chart" src="https://github.com/user-attachments/assets/7d98613c-a7e8-48e1-8dfc-ac5ce9016eb3" />
 <p>
-<a href="URL_TO_IMAGE" download="https://github.com/user-attachments/assets/7d98613c-a7e8-48e1-8dfc-ac5ce9016eb3">Download Image</a>
+
+[Download Note Chart](https://github.com/user-attachments/assets/7d98613c-a7e8-48e1-8dfc-ac5ce9016eb)
+
 </p>
 
 
