@@ -16,7 +16,7 @@ A complete table of the pitches each pipe can produce is seen below. (Credit to 
 - [Subbass](https://github.com/CSOS-Team/SoundOfSteam/wiki/Subbass)
 - [Posaune](https://github.com/CSOS-Team/SoundOfSteam/wiki/Posaune)
 - Voix Celeste
-- Viola
+- [Viola](https://github.com/CSOS-Team/SoundOfSteam/wiki/Viola)
 - English Horn
 - Hohlflute
 - Rohrflute
