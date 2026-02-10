@@ -18,7 +18,7 @@ A complete table of the pitches each pipe can produce is seen below. (Credit to 
 - [Voix Celeste](https://github.com/CSOS-Team/SoundOfSteam/wiki/Voix-Celeste)
 - [Viola](https://github.com/CSOS-Team/SoundOfSteam/wiki/Viola)
 - [English Horn](https://github.com/CSOS-Team/SoundOfSteam/wiki/English-Horn)
-- Hohlflute
+- [Hohlflute](https://github.com/CSOS-Team/SoundOfSteam/wiki/Hohlflute)
 - Rohrflute
 - [Haunted Whistle](https://github.com/CSOS-Team/SoundOfSteam/wiki/Haunted-Whistle)
 - [Prestant](https://github.com/CSOS-Team/SoundOfSteam/wiki/Prestant)
