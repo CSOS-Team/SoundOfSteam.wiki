@@ -80,8 +80,7 @@ The Haunted Whistle is a pipe that plays at an 8’ pitch. Not much is know abou
 
 | Version | Change |
 |-|-|
-| Beta 0.2.0 | Added Diapason |
-| Beta 0.6.0 | Added pipe swapping|
+| Beta 0.8.0 | Added Haunted Whistle |
 
 
 
