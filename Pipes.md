@@ -21,7 +21,7 @@ A complete table of the pitches each pipe can produce is seen below. (Credit to 
 - Hohlflute
 - Rohrflute
 - [Haunted Whistle](https://github.com/CSOS-Team/SoundOfSteam/wiki/Haunted-Whistle)
-- Prestant
+- [Prestant](https://github.com/CSOS-Team/SoundOfSteam/wiki/Prestant)
 
 ## Crafting Components
 - [Pipe Base](https://github.com/CSOS-Team/SoundOfSteam/wiki/Pipe-Base)
