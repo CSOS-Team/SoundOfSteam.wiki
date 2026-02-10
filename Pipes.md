@@ -20,7 +20,7 @@ A complete table of the pitches each pipe can produce is seen below. (Credit to 
 - English Horn
 - Hohlflute
 - Rohrflute
-- [Haunted Whistle] (https://github.com/CSOS-Team/SoundOfSteam/wiki/Haunted-Whistle)
+- [Haunted Whistle](https://github.com/CSOS-Team/SoundOfSteam/wiki/Haunted-Whistle)
 - Prestant
 
 ## Crafting Components
