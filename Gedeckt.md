@@ -1,11 +1,11 @@
-<img src="https://github.com/user-attachments/assets/5685ebd0-086b-4db6-acc5-28b35a1c9d4f" width="200" height="auto">
+<img width="200" height="auto" alt="Gedeckt" src="https://github.com/user-attachments/assets/f3638ea9-121d-47d0-9655-43d52f127d4a" />
 
 The Gedeckt is a pipe that plays at an 8’ pitch. It has a smooth and round tone. Its name means "stopped" or covered" and it's probably one of the most common flute stops in an organ.
 
 ## Crafting
 | Ingredients | Recipe |
 | ----------- | ------ |
-| 1 Spruce Plank, 1 Spruce Slab, 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/5521da25-9668-4307-8912-073c3081ef33" width="auto" height="196"> |
+| 1 Spruce Plank, 1 Spruce Slab, 1 [[Pipe Base]] | <img width="auto" height="196" alt="image" src="https://github.com/user-attachments/assets/a386d0ee-b6f6-4cca-afad-8744c3332b6c" /> |
 
 
 ## Range: F#1-F#6
@@ -80,7 +80,9 @@ The Gedeckt is a pipe that plays at an 8’ pitch. It has a smooth and round ton
 
 | Version | Change |
 |-|-|
-| Beta 0.0.2 | Added Gedeckt |
+| Beta 0.2.0 | Added Gedeckt |
+| Beta 0.8.0 | Changed Gedeckt Model to have stopper on top |
+
 
 
 ***
