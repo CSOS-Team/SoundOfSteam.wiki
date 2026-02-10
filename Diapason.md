@@ -8,8 +8,6 @@ The Diapason is a pipe that plays at an 8’ pitch. It’s the main voice of an 
 | 2 [Zinc Ingot](https://create.fandom.com/wiki/Zinc_Ingot), 1 [[Pipe Base]] | <img src="https://github.com/user-attachments/assets/7729e350-d7af-4467-955f-b5a13ba95e14" width="auto" height="196"> |
 
 
-## Sound Samples
-
 
 
 ## Range: F#1-F#6
@@ -84,7 +82,9 @@ The Diapason is a pipe that plays at an 8’ pitch. It’s the main voice of an 
 
 | Version | Change |
 |-|-|
-| Beta 0.0.2 | Added Diapason |
+| Beta 0.2.0 | Added Diapason |
+| Beta 0.6.0 | Added pipe swapping|
+
 
 
 ***
