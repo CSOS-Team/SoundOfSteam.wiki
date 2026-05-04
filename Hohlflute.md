@@ -1,3 +1,4 @@
+<img src="https://github.com/user-attachments/assets/08532f89-2888-4e70-9a1f-444ce951d037" width="200" height="auto">
 
 The Hohlflute is a 4' Stop. It's a flue pipe with a strong, hollow tone.
 
