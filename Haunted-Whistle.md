@@ -1,4 +1,6 @@
 
+<img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/bc9c5ed9-fa68-4a62-a0a4-c852eb7b8a6d" />
+
 The Haunted Whistle is a pipe that plays at an 8’ pitch. Not much is know about this mysterious pipe...
 
 ## Obtaining
