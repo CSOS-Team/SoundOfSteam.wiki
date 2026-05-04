@@ -3,8 +3,6 @@
 
 Takes an input from a midi device and passes it to the [[Stop Master]]
 
-### Currently Only Available in 1.20.1
-
 ## Usage
 
 Tutorial at [[Live Midi]]
