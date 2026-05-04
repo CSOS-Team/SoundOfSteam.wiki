@@ -1,4 +1,6 @@
 
+<img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/1245d1f0-3891-4de0-899d-758dfdfabdb1" />
+
 The Prestant is a 4' Stop. It's a foundational, versatile, and bright stop that belongs to the Principal Chorus.
 
 ## Usage
